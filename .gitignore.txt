@@ -1,0 +1,22 @@
+# Java / Spring Boot
+/JobApp_Spring_BE/target
+*.class
+*.iml
+/.idea
+/.project
+/.settings
+/out
+
+# React / Node.js
+/JobApp_ReactUI/node_modules
+/JobApp_ReactUI/.pnp
+/JobApp_ReactUI/build
+/JobApp_ReactUI/dist
+/JobApp_ReactUI/.npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
